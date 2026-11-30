@@ -113,7 +113,12 @@ header {
     width: 100%;
 
     > ul {
-      float: right;
+      display: flex;
+      align-content: end;
+
+      > li {
+        color: red;
+      }
     }
 
     > nav {
