@@ -1,5 +1,5 @@
 @charset "UTF-8";
-@import "./Common\ Site\ Style\ 1.0.css";
+@import "./Common\ Site\ Style\ 1.0.css?v=1.0.0";
 
 :root {
     --primary-color: #2563eb;
