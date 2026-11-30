@@ -45,13 +45,9 @@ body {
 @media (min-width: 48px) {
 /*@media (600px <= width <= 1024px) {}
   - modern alternative that's more specific but not supported by old browsers*/
-  body {
-    background-color: red;
-  }
 }
 
 @media (pointer: none) {
-
 }
 
 
