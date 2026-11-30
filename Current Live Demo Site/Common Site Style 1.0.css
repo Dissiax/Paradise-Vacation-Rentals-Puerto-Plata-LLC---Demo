@@ -69,9 +69,12 @@ header {
   flex-wrap: nowrap;
   background-color: #f0f0f0ff;
 
-  > img {
-    height: 1.5em;
-    aspect-ratio: 1/1;
+  > a:has(img) {
+    :is(&),
+    :is(&) > * {
+      height: 5em;
+      aspect-ratio: 1/1;
+    }
   }
 
   > div {
