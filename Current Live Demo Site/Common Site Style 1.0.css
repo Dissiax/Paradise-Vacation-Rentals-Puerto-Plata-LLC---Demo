@@ -114,10 +114,12 @@ header {
 
     > ul {
       display: flex;
+      flex-direction: row;
       align-content: end;
+      width: 100%;
 
       > li {
-        color: red;
+        background-color: red;
       }
     }
 
