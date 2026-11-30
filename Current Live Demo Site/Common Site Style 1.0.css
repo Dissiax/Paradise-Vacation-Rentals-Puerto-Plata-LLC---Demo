@@ -111,12 +111,14 @@ header {
     flex-wrap: nowrap;
     align-content: start;
     width: 100%;
+    border: 1px solid green;
 
     > ul {
       display: flex;
       flex-direction: row;
       align-content: end;
       width: 100%;
+      border: 1px solid pink;
 
       > li {
         background-color: red;
