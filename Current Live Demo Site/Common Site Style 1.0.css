@@ -100,7 +100,7 @@ header {
   > a:has(img) {
     :is(&),
     :is(&) > * {
-      height: 5em;
+      height: 3rem;
       aspect-ratio: 1/1;
     }
   }
@@ -121,6 +121,10 @@ header {
       flex-direction: row;
       justify-content: space-around;
       flex-wrap: wrap;
+
+      li {
+        display: inline-block;
+      }
     }
   }
 }
