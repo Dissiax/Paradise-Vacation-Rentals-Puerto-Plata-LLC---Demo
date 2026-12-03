@@ -14,35 +14,33 @@ html {
 
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  font-size: 1rem;
-}
 
-
-
-
-
-
-
-
-
-:has(a, input, button) {
-  :is(&), 
-  :is(&) > * {
-    min-height: 24px;
+  :is(a, button, input) {
     min-width: 24px;
+    min-height: 24px;
+    margin: 4px;
     @media (any-pointer: coarse) {
-      min-height: 48px;
       min-width: 48px;
-      margin: 4px;
+      min-height: 48px;
+      margin: 8px;
     }
   }
 }
+
+
+
+
+
+
+
+
+
 
 /* --------------------------------------------- */
 /* --------- Fallback & Error Handling --------- */
 /* --------------------------------------------- */
 
-@media (min-width: 48px) {
+@media (min-width: var(--umin)) {
 /*@media (600px <= width <= 1024px) {}
   - modern alternative that's more specific but not supported by old browsers*/
 }
@@ -89,53 +87,63 @@ header {
   position: fixed;
   top: 0;
   left: 0;
-  max-height: 25dvh;
-  width: 100dvw;
-  display: flex;
-  flex-direction: row;
-  align-content: start;
-  flex-wrap: nowrap;
+}
+header, .topPad {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 1rem;
   background-color: #f0f0f0ff;
 
-  > a:has(img) {
-    :is(&),
-    :is(&) > * {
-      height: 3rem;
-      aspect-ratio: 1/1;
+  > a {
+    grid-row: 1/-1;
+    display: block;
+    
+    img {
+      display: block;
+      height: 100%;
+      width: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
     }
   }
 
-  > div {
+  > ul {
     display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
-    align-content: start;
-    width: 100%;
-    border: 1px solid green;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid #f0f0f0;
 
-    > ul {
-      display: flex;
-      flex-direction: row;
-      align-content: end;
-      width: 100%;
-      border: 1px solid pink;
-
-      > li {
-        background-color: red;
-      }
+    > li {
+      display: block;
+      height: fit-content;
+      background-color: red;
     }
+  }
 
-    > nav {
-      display: flex;
-      flex-direction: row;
-      justify-content: space-around;
-      flex-wrap: wrap;
+  > nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    padding-top: 0.25rem;
+    
+    li {
+      display: inline-block;
 
-      li {
+      a {
         display: inline-block;
+        height: 1.5lh;
       }
     }
   }
+
+  input, label {display: none;}
+
 }
 
 
