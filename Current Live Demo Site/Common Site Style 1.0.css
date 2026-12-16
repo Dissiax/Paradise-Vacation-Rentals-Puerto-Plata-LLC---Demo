@@ -162,7 +162,8 @@ header {
 
 main {
   padding-top: 4lh;
-  height: 100dvh;
+  min-height: 100dvh;
+  width: 100%;
 }
 
 form {
