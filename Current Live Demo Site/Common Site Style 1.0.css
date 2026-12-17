@@ -13,6 +13,16 @@ html {
 
 body {
   font-family: system-ui, -apple-system, sans-serif;
+  width: 100%;
+}
+
+
+
+
+
+.interact {
+  min-height: 44px;
+  min-width: 44px;
 }
 
 
@@ -23,11 +33,12 @@ header {
   position: fixed;
   top: 0;
   left: 0;
-  height: 4lh;
-  width: 100%;
+  height: auto;
+  width: inherit;
   display: grid;
-  grid-template-rows: 50% 50%;
-  grid-template-columns: 4lh 1fr;
+  grid-template-rows: repeat(2, auto);
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
   background-color: #f8f8f8ff;
   padding: 0.5rem;
   
@@ -55,11 +66,12 @@ header {
     display: flex;
     justify-content: end;
     align-items: center;
-    gap: 1rem;
+    gap: 1lh;
     li {
       position: relative;
       overflow: hidden;
       height: 1lh;
+      min-height: inherit;
       aspect-ratio: 1/1;
       border: none;
       border-radius: 50%;
@@ -138,8 +150,8 @@ header {
       display: flex;
       justify-content: start;
       align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
+      gap: 1lh;
+      flex-wrap: nowrap;
     }
   }
   nav li:hover > * {
