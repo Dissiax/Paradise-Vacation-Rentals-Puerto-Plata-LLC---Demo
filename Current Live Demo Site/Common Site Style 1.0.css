@@ -174,7 +174,7 @@ form {
   scroll-snap-type: x mandatory;
   > fieldset {
     scroll-snap-align: center;
-    padding: 2lh;
+    /*padding: 2lh;*/
   }
 }
 
