@@ -56,10 +56,10 @@ header {
   position: fixed;
   top: 0;
   left: 0;
-  height: auto;
+  height: fit-content;
   width: inherit;
   display: grid;
-  grid-template-rows: auto auto;
+  grid-template-rows: repeat(2, auto);
   grid-template-columns: auto 1fr;
   gap: 1rem;
   background-color: #f8f8f8ff;
@@ -68,7 +68,7 @@ header {
   overflow-y: hidden;
   touch-action: pan-y;
   overscroll-behavior-x: none;
-  /*scrollbar-width: none;*/
+  scrollbar-width: none;
   container-type: scroll-state;
   
   > a {
@@ -80,7 +80,7 @@ header {
     }
   }
   
-  > *:is(ul, nav) {
+  > *:not(a) {
     display: flex;
     align-items: center;
     gap: 1rem;
@@ -88,11 +88,11 @@ header {
   }
   
   ul {list-style: none;}
-  li:hover {
+  li:hover, a:hover {
     opacity: 0.5;
     cursor: pointer;
   }
-  li:active {
+  li:active, a:active {
     opacity: 1;
     color: #f8f8f8ff;
     background-color: black;
@@ -234,12 +234,11 @@ Responsive Display Adjustments
   header {
     nav {
       grid-area: 1 / 2 / 1 / -1;
-      background: brown;
       visibility: hidden;
-    pointer-events: none;
-    user-select: none;
-    white-space: nowrap;
-    z-index: -1;
+      pointer-events: none;
+      user-select: none;
+      white-space: nowrap;
+      z-index: -1;
     }
   }
 }
