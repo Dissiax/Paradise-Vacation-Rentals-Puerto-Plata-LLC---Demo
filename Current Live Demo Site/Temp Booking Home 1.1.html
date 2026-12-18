@@ -48,9 +48,15 @@
         <fieldset id="date">
           <legend>Select Days to Book</legend>
           <div id="yearF">
-            <label></label>
-            <label><input type="radio" name="year" value="2027" checked></label>
-            <label><input type="radio" name="year" value="2028"></label>
+            <div></div>
+            <div>
+				<input type="radio" name="sYear" value="2027" id="s2027" checked>
+				<label for="s2027">Start Year: 2027</label>
+				<input type="radio" name="eYear" value="2027" id="e2027">
+				<label for="e2027">End Year: 2027</label>
+			</div>
+            <div><input type="radio" name="year" value="2028" if="y2028">
+			<label for="y2028">2028</label></div>
             <label><input type="radio" name="year" value="2029"></label>
             <label><input type="radio" name="year" value="2030"></label>
             <label><input type="radio" name="year" value="2031"></label>
@@ -73,35 +79,9 @@
             <label><input type="radio" name="month" value="Dec" checked></label>
             <label></label>
           </div>
-          <!--<select id="yearF" name="year" form="placeBooking">
-            <option value="2026" selected>2026</option>
-            <option value="2027">2027</option>
-            <option value="2028">2028</option>
-            <option value="2029">2029</option>
-            <option value="2030">2030</option>
-            <option value="2031">2031</option>
-            <option value="2032">2032</option>
-            <option value="2033">2033</option>
-            <option value="2034">2034</option>
-            <option value="2035">2035</option>
-          </select>
-          <select id="monthF" name="month" form="placeBooking">
-            <option value="January">January</option>
-            <option value="Febuary">Febuary</option>
-            <option value="March">March</option>
-            <option value="April">April</option>
-            <option value="May">May</option>
-            <option value="June">June</option>
-            <option value="July">July</option>
-            <option value="August">August</option>
-            <option value="September">September</option>
-            <option value="October">October</option>
-            <option value="November">November</option>
-            <option value="December" selected>December</option>
-          </select>-->
           <div id="dayF">
             <b>Sun</b><b>Mon</b><b>Tus</b><b>Wed</b><b>Thu</b><b>Fri</b><b>Sat</b>
-            <label><input type="radio" name="day" value="1" checked></label>
+            <label><input type="radio" name="day" value="1"></label>
             <label><input type="radio" name="day" value="2"></label>
             <label><input type="radio" name="day" value="3"></label>
             <label><input type="radio" name="day" value="4"></label>
