@@ -1,0 +1,30 @@
+@charset "UTF-8";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scrollbar-width: auto;
+  scrollbar-color: initial initial;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  width: 100%;
+}
+
+
+
+
+
+/*
+General styles used to enhance user accessability in the site
+*/
+
+.interact {
+  min-height: 44px;
+  min-width: 44px;
+}
