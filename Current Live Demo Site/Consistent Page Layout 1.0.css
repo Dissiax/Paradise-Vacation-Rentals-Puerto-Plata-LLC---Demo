@@ -184,9 +184,9 @@ Responsive Display Adjustments
   }
 }
 
-@container scroll-state(scrollable: block) {
-  nav > ul {
-    
+@container not scroll-state(scrollable: none) {
+  nav {
+    background: red;
   }
 }
 
