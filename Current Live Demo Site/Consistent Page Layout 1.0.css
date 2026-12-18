@@ -20,8 +20,9 @@ header {
   
   > a {
     grid-area: 1 / 1 / -1 / 1;
+    height: inherit;
     img {
-      height: 100%;
+      height: inherit;
       aspect-ratio: 1/1;
     }
   }
@@ -48,10 +49,11 @@ Utility Bar styles
     justify-content: end;
     align-items: center;
     gap: 1lh;
+    height: 1lh;
     li {
       position: relative;
       overflow: hidden;
-      height: 1lh;
+      height: inherit;
       min-height: inherit;
       aspect-ratio: 1/1;
       border: none;
@@ -134,6 +136,7 @@ Navigation Bar styles
   nav {
     grid-area: 2 / 2 / 2 / -1;
     overflow: auto;
+    height: 1lh;
     container-type: scroll-state;
     ul {
       display: flex;
