@@ -1,5 +1,12 @@
 @charset "UTF-8";
 
+/*
+Initial DOM setup and golbal styling choices
+*/
+
+:root {
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
