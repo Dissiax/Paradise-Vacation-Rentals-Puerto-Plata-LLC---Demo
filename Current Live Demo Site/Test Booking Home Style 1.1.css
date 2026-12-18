@@ -1,6 +1,36 @@
 @charset "UTF-8";
-@import "./Cosistent\ Page\ Layout\ 1.0.css?v=1.0.0";
 
+/*
+Main Content container styles
+*/
+
+main {
+}
+
+
+
+
+
+/*
+Date Selection Fieldset styles
+*/
+
+#date {
+    label {display: none;}
+    input[name="eYear"] {
+        display: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+/*
 :root {
     --primary-color: #2563eb;
 }
@@ -74,3 +104,4 @@
     background-color:gold;
     outline:3px solid gold;
 }
+*/
