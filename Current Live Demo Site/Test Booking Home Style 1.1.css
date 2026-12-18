@@ -17,7 +17,7 @@ Date Selection Fieldset styles
 
 #date {
     label {display: none;}
-    input[name="eYear"] {
+    input:where([name="eYear"], [name="eMonth"], [name="eDay"]) {
         display: none;
     }
 }
