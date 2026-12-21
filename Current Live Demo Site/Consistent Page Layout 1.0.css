@@ -24,6 +24,7 @@ header {
     gap: inherit;
     overflow-x: auto;
     overflow-y: none;
+    border: 1px solid red;
     > * {
       display: flex;
       align-items: center;
@@ -32,8 +33,11 @@ header {
       height: inherit;
       width: inherit;
       white-space: nowrap;
+      background: green;
     }
   }
+
+  li {border: 1px solid blue;}
   
   /*& > :first-child {
     grid-area: 1 / 1 / -1 / 1;
@@ -163,7 +167,7 @@ Navigation Bar styles
 */
   
   #primaryNav {
-    grid-area: 2 / 2 / 2 / -1;
+    grid-area: -1 / -1 / -1 / -1;
     li:hover > * {
       position: relative;
       &::after {
@@ -187,7 +191,7 @@ Responsive Display Adjustments
 */
 
 @container scroll-state(scrolled: bottom) {
-  header {
+  /*header {
     grid-template-rows: auto;
   }
   nav {
@@ -195,7 +199,7 @@ Responsive Display Adjustments
   }
   li:had(#hamburger) {
     display: block;
-  }
+  }*/
 }
 
 @container not scroll-state(scrollable: none) {
