@@ -13,7 +13,7 @@ header {
   display: grid;
   grid-template-rows: min-content min-content;
   grid-template-columns: min-content 1fr;
-  gap: 8px 1rem;
+  gap: 2px 1rem;
   padding: 0.5rem;
   background-color: #f8f8f8ff;
   container-type: scroll-state;
@@ -30,10 +30,12 @@ header {
       align-items: center;
       gap: inherit;
       flex-wrap: nowrap;
-      height: inherit;
       width: inherit;
       white-space: nowrap;
       background: green;
+    }
+    * {
+      height: inherit;
     }
   }
 
