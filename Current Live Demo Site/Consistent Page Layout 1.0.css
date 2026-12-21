@@ -18,7 +18,7 @@ header {
   background-color: #f8f8f8ff;
   container-type: scroll-state;
 
-  > * {
+  > *:not(#siteLogo) {
     display: block;
     width: auto;
     gap: inherit;
@@ -30,6 +30,7 @@ header {
       align-items: center;
       gap: inherit;
       flex-wrap: nowrap;
+      height: auto;
       width: inherit;
       white-space: nowrap;
       background: green;
