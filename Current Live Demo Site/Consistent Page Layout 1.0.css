@@ -68,11 +68,11 @@ Site Logo styles
 #siteLogo {
   grid-area: 1 / 1 / -1 / 1;
   display: block;
-  height: inherit;
+  height: 100%;
   aspect-ratio: 1/1;
   img {
     height: inherit;
-    aspect-ratio: 1/1;
+    width: inherit;
   }
 }
 
@@ -82,7 +82,7 @@ Utility Bar styles
   
   #utilityBar {
     grid-area: 1 / -1 / 1 / -1;
-    justify-content: end;
+    > * {justify-content: end;}
     li {
       position: relative;
       overflow: hidden;
