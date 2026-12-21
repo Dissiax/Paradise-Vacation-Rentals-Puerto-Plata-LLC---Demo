@@ -8,24 +8,39 @@ header {
   position: fixed;
   top: 0;
   left: 0;
-  height: auto;
+  height: fit-content;
   width: inherit;
   display: grid;
-  grid-template-rows: repeat(2, auto);
+  grid-template-rows: auto auto;
   grid-template-columns: auto 1fr;
   gap: 1rem;
-  background-color: #f8f8f8ff;
   padding: 0.5rem;
+  background-color: #f8f8f8ff;
   container-type: scroll-state;
+
+  > * {
+    display: block;
+    width: auto;
+    gap: inherit;
+    > * {
+      display: flex;
+      align-items: center;
+      gap: inherit;
+      flex-wrap: nowrap;
+      height: fit-content;
+      width: inherit;
+    }
+  }
   
-  > a {
+  /*& > :first-child {
     grid-area: 1 / 1 / -1 / 1;
     height: inherit;
+    width: fit-content;
     img {
       height: inherit;
       aspect-ratio: 1/1;
     }
-  }
+  }*/
   ul {list-style: none;}
   
   li:hover {
@@ -40,16 +55,26 @@ header {
 }
 
 /*
+Site Logo styles
+*/
+
+#siteLogo {
+  grid-area: 1 / 1 / -1 / 1;
+  height: auto;
+  width: fit-content;
+  img {
+    height: inherit;
+    aspect-ratio: 1/1;
+  }
+}
+
+/*
 Utility Bar styles
 */
   
   #utilityBar {
-    grid-area: 1 / 2 / 1 / -1;
-    display: flex;
+    grid-area: 1 / -1 / 1 / -1;
     justify-content: end;
-    align-items: center;
-    gap: 1lh;
-    height: 1lh;
     li {
       position: relative;
       overflow: hidden;
@@ -133,29 +158,19 @@ Utility Bar styles
 Navigation Bar styles
 */
   
-  nav {
+  #primaryNav {
     grid-area: 2 / 2 / 2 / -1;
-    overflow: auto;
-    height: 1lh;
-    container-type: scroll-state;
-    ul {
-      display: flex;
-      justify-content: start;
-      align-items: center;
-      gap: 1lh;
-      flex-wrap: nowrap;
-    }
-  }
-  nav li:hover > * {
-    position: relative;
-    &::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: currentColor
+    li:hover > * {
+      position: relative;
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: currentColor
+      }
     }
   }
 
