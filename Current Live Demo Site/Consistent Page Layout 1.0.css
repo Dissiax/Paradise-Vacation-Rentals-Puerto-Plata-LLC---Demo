@@ -30,7 +30,7 @@ header {
       align-items: center;
       gap: inherit;
       flex-wrap: nowrap;
-      height: auto;
+      height: 100%;
       width: inherit;
       white-space: nowrap;
       background: green;
