@@ -71,9 +71,8 @@ Site Logo styles
 #siteLogo {
   grid-area: 1 / 1 / -1 / 1;
   display: block;
-  height: inherit;
+  height: 100%;
   aspect-ratio: 1/1;
-  contain: size;
   img {
     height: inherit;
     width: inherit;
