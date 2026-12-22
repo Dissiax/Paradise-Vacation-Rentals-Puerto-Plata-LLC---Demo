@@ -69,11 +69,12 @@ Site Logo styles
 */
 
 #siteLogo {
-  /*grid-area: 1 / 1 / -1 / 1;*/
+  grid-area: 1 / 1 / -1 / 1;
   display: contents;
   img {
     grid-area: 1 / 1 / -1 / 1;
     object-fit: cover;
+    height: inherit;
     /*height: inherit;
     width: inherit;*/
   }
