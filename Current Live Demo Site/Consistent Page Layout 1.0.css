@@ -30,7 +30,7 @@ header {
       align-items: center;
       gap: inherit;
       flex-wrap: nowrap;
-      height: 100%;
+      height: inherit;
       width: inherit;
       white-space: nowrap;
       background: green;
@@ -69,7 +69,6 @@ Site Logo styles
 */
 
 #siteLogo {
-  grid-area: 1 / 1 / -1 / 1;
   display: contents;
   img {
     grid-area: 1 / 1 / -1 / 1;
