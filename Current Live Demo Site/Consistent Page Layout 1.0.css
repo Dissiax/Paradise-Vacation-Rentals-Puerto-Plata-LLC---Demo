@@ -204,8 +204,8 @@ Responsive Display Adjustments
 }
 
 @container not scroll-state(scrollable: none) {
-  nav {
-    background: red;
+  header nav {
+    grid-area: 1 / -1 / 1 / -1;
   }
 }
 
