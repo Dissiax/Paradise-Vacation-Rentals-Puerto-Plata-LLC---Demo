@@ -12,7 +12,7 @@ header {
   width: inherit;
   display: grid;
   grid-template-rows: min-content min-content;
-  grid-template-columns: min-content 1fr;
+  grid-template-columns: auto 1fr;
   gap: 2px 1rem;
   padding: 0.5rem;
   background-color: #f8f8f8ff;
@@ -74,7 +74,8 @@ Site Logo styles
   img {
     grid-area: 1 / 1 / -1 / 1;
     object-fit: contain;
-    height: inherit;
+    height: 0;
+    min-height: 100%;
     /*height: inherit;
     width: inherit;*/
   }
