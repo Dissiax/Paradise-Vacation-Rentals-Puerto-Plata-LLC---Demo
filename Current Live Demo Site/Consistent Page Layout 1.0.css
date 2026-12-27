@@ -35,9 +35,6 @@ header {
       white-space: nowrap;
       background: green;
     }
-    * {
-      height: inherit;
-    }
   }
 
   li {border: 1px solid blue;}
