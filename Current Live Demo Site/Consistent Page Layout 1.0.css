@@ -13,7 +13,7 @@ header {
   display: grid;
   grid-template-rows: auto auto;
   grid-template-columns: auto 1fr;
-  gap: 2px 1rem;
+  gap: 0px 1rem;
   padding: 0.5rem;
   background-color: #f8f8f8ff;
   container-type: scroll-state;
