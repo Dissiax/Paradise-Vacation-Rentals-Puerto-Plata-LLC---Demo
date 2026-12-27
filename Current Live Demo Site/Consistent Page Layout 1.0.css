@@ -13,7 +13,7 @@ header {
   display: grid;
   grid-template-rows: auto auto;
   grid-template-columns: auto 1fr;
-  gap: 0px 1rem;
+  gap: 0px 0.5rem;
   padding: 0.5rem;
   background-color: #f8f8f8ff;
   container-type: scroll-state;
@@ -71,7 +71,7 @@ Site Logo styles
     grid-area: 1 / 1 / -1 / 1;
     object-fit: cover;
     height: 0;
-    min-height: 200%;
+    min-height: 100%;
     /*height: inherit;
     width: inherit;*/
   }
