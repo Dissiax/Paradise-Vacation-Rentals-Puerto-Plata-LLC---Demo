@@ -214,6 +214,10 @@ Navigation Bar styles
 Side Nav
 */
 
+#hamburger:checked {
+  color: orange;
+}
+
 li:has(#hamburger:checked) {
   color: red;
   * {
