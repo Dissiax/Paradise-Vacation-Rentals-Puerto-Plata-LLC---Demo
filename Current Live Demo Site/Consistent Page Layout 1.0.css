@@ -154,7 +154,12 @@ Utility Bar styles
     }
   }
 
-  #hamburger {appearance: none}
+  #hamburger {
+    appearance: none;
+    height: inherit;
+    width: inherit;
+    border: 2px solid pink;
+  }
   li:has(#hamburger) {
     display: none;
     border-radius: 0;
