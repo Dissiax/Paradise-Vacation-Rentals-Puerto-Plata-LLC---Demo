@@ -163,6 +163,7 @@ Utility Bar styles
   li:has(#hamburger) {display:contents}
   label:has(#hamburger) {
     display: none;
+    align-items: center;
     height: 100%;
     aspect-ratio: 1/1;
     border-radius: 0;
@@ -272,7 +273,7 @@ Responsive Display Adjustments
   }
 
   label:has(#hamburger) {
-    display: block;
+    display: inline-flex;
     color: brown;
   }
 }
