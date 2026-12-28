@@ -20,18 +20,6 @@ header {
   padding: 0.5rem;
   background-color: #f8f8f8ff;
 
-  li {border: 1px solid blue;}
-  ul {list-style: none;}
-  
-  li:hover {
-    opacity: 0.5;
-    cursor: pointer;
-  }
-  li:active {
-    opacity: 1;
-    color: #f8f8f8ff;
-    background-color: black;
-  }
 }
 
 /*
@@ -69,9 +57,26 @@ Main header styles
 }
 
 #mainHeader ul {
+  list-style: none;
   display: flex;
   flex-direction: row;
   gap: 0.5rem;
+  min-height: 2lh;
+  font-size: 150%;
+}
+
+#mainHeader li {
+  height: inherit;
+  border: 1px solid blue;
+  &:hover {
+    opacity: 0.5;
+    cursor: pointer;
+  }
+  &:active {
+    opacity: 1;
+    color: #f8f8f8ff;
+    background-color: black;
+  }
 }
 
 /*
