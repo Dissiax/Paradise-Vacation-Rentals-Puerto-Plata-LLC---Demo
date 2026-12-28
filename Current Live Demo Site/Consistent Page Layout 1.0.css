@@ -211,6 +211,26 @@ Navigation Bar styles
 
 
 /*
+Side Nav
+*/
+
+#mainHeader:has(#hamburger:checked) {
+  &::after {
+    position: fixed;
+    top: 0;
+    left: 75dvw;
+    display: block;
+    height: 100dvh;
+    width: 25dvw;
+    background-color: purple;
+  }
+}
+
+
+
+
+
+/*
 Responsive Display Adjustments
 */
 
