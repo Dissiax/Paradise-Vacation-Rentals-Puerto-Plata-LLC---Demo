@@ -53,7 +53,7 @@ Main header styles
   gap: 0;
   align-items: stretch;
   overflow-y: hidden;
-  overflow-x: auto;
+  overflow-x: hidden;
   container-type: scroll-state;
   container-name: head-scroll;
 }
