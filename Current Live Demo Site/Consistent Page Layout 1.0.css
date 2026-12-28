@@ -157,7 +157,7 @@ Utility Bar styles
   #hamburger {appearance: none;}
   li:has(#hamburger) {
     display: none;
-    height: inherit;
+    height: 100%;
     aspect-ratio: 1/1;
     border-radius: 0;
     background-color: inherit;
