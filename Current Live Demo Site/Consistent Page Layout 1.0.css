@@ -227,7 +227,6 @@ Side Nav
 }
 
 label:has(#hamburger:checked) {
-  display: inline-flex;
   color: red;
   * {
     color: red;
@@ -272,9 +271,9 @@ Responsive Display Adjustments
     visibility: hidden;
   }
 
-  li:has(#hamburger) {
+  label:has(#hamburger) {
     display: block;
-    color: green;
+    color: brown;
   }
 }
 
