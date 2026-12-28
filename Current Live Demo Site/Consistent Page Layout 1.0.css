@@ -223,6 +223,18 @@ Side Nav
     height: 100dvh;
     width: 25dvw;
     background-color: purple;
+    anchor-name: --side-nav;
+  }
+
+  #primaryNav a::after {
+    content: attr(anav);
+    position: absolute;
+    position-anchor: --side-nav;
+    position-area: top center;
+    display: block;
+    height: 2lh;
+    width: auto;
+    top: calc(2lh * calc(sibling-index() - 1));
   }
 }
 
@@ -236,8 +248,8 @@ Responsive Display Adjustments
 
 @container head-scroll scroll-state(scrollable: x) {
   #primaryNav > ul {
-    /*grid-area: 1 / 1 / 1 / 1;
-    visibility: hidden;*/
+    grid-area: 1 / 1 / 1 / 1;
+    visibility: hidden;
   }
 
   li:has(#hamburger) {
