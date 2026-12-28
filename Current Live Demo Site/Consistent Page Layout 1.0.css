@@ -48,8 +48,8 @@ Main header styles
   height: auto;
   width: 100%;
   display: grid;
-  /*grid-template-rows: repeat(auto,1fr);*/
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: repeat(auto,1fr);
+  /*grid-template-rows: 1fr 1fr;*/
   gap: 0;
   align-items: stretch;
   overflow-y: hidden;
@@ -157,23 +157,29 @@ Utility Bar styles
   #hamburger {appearance: none}
   li:has(#hamburger) {
     display: none;
-    aspect-ratio: 1/1;
+    background-color: inherit;
+    background-image: linear-gradient(
+      to bottom,
+      currentColor 0 20%,
+      transparent 20% 40%,
+      currentColor 40% 50%
+    );
+    background-size: 100% 50%;
+    /*aspect-ratio: 1/1;
     border-radius: 0;
-    /*border-width: 4px 0 4px 0;*/
     border-width: 20% 0 20% 0;
     border-style: solid;
     border-color: currentColor;
     &::after {
       content: "";
       box-sizing: border-box;
-      /*height: 4px;*/
       height: inherit;
       width: inherit;
       position: absolute;
       top: -40%;
       left: 0;
       border-bottom: 20% solid currentColor;
-    }
+    }*/
   }
 
 /*
@@ -209,6 +215,7 @@ Responsive Display Adjustments
 @container head-scroll scroll-state(scrollable: x) {
   #primaryNav > ul {
     grid-area: 1 / 1 / 1 / 1;
+    visibility: hidden;
   }
 
   li:has(#hamburger) {
