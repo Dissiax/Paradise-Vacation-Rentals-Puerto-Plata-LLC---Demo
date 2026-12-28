@@ -51,7 +51,6 @@ Main header styles
   grid-template-rows: 1fr 1fr;
   align-items: stretch;
   overflow-y: hidden;
-  container-type: scroll-state;
 }
 
 #mainHeader > * {
@@ -62,15 +61,16 @@ Main header styles
   list-style: none;
   display: flex;
   flex-direction: row;
-  gap: 0.5rem;
+  gap: 1.25rem;
   min-height: 2lh;
   font-size: 150%;
   overflow-x: auto;
+  container-type: scroll-state;
+  container-name: head-scroll;
 }
 
 #mainHeader li {
   height: 100%;
-  border: 1px solid blue;
   white-space: nowrap;
   align-content: center;
   &:hover {
@@ -200,21 +200,10 @@ Navigation Bar styles
 Responsive Display Adjustments
 */
 
-@container scroll-state(scrolled: bottom) {
-  /*header {
-    grid-template-rows: auto;
-  }
-  nav {
-    display: none;
-  }
-  li:had(#hamburger) {
-    display: block;
-  }*/
-}
-
-@container not scroll-state(scrollable: none) {
+@container head-scroll scroll-state(scrollable: x) {
   * {
     background: purple;
+    color: blue;
   }
   nav {
     background-color: red;
