@@ -156,12 +156,15 @@ Utility Bar styles
 
   #hamburger {appearance: none;}
   li:has(#hamburger) {
+    display: none;
+    height: inherit;
+    aspect-ratio: 1/1;
+    border-radius: 0;
+    background-color: inherit;
     label {
-      display: none;
+      display: block;
       height: inherit;
-      aspect-ratio: 1/1;
-      border-radius: 0;
-      background-color: inherit;
+      width: inherit;
       background-image: linear-gradient(
         to bottom,
         currentColor 0 20%,
@@ -264,9 +267,7 @@ Responsive Display Adjustments
   }
 
   li:has(#hamburger) {
-    label {
-      display: block;
-    }
+    display: block;
   }
 }
 
