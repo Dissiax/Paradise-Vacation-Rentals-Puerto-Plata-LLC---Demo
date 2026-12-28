@@ -1,22 +1,24 @@
 @charset "UTF-8";
 
-/*
-Page Header style
-*/
+
+
+
+
+
+
+
 
 header {
   position: fixed;
   top: 0;
   left: 0;
-  height: auto;
-  width: inherit;
-  display: flex;
-  flex-direction: row;
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr;
   align-items: stretch;
   gap: 0.5rem;
   padding: 0.5rem;
   background-color: #f8f8f8ff;
-  /*container-type: scroll-state;*/
 
   li {border: 1px solid blue;}
   ul {list-style: none;}
@@ -38,13 +40,15 @@ Site Logo styles
 
 #siteLogo {
   contain: size;
+  height: 100%;
+  aspect-ratio: 1 / 1;
   display: block;
-  width: 10%;
+
   img {
     display: block;
-    object-fit: cover;
     width: 100%;
     height: 100%;
+    object-fit: contain;
   }
 }
 
