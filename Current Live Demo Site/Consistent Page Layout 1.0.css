@@ -206,12 +206,12 @@ Responsive Display Adjustments
 */
 
 @container head-scroll scroll-state(scrollable: x) {
- * {
+ /* {
    color: yellow;
    background-color: black;
- }
+ }*/
   
-  nav > * {
+  nav * {
     /*grid-area: 1 / 1 / 1 / 1;*/
     background-color: pink;
   }
