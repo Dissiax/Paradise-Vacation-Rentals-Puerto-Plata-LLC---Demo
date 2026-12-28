@@ -74,6 +74,7 @@ Main header styles
   height: 100%;
   white-space: nowrap;
   align-content: center;
+  color: cyan;
   &:hover {
     opacity: 0.5;
     cursor: pointer;
