@@ -179,7 +179,10 @@ Navigation Bar styles
 */
   
   #primaryNav {
-    ul {grid-area: 2 / 1 / 2 / 1;}
+    ul {
+      grid-area: 2 / 1 / 2 / 1;
+      color: blue;
+    }
     li:hover > * {
       position: relative;
       &::after {
@@ -208,8 +211,8 @@ Responsive Display Adjustments
  }
   
   nav {
-    grid-area: 1 / 1 / 1 / 1;
-    background-color: pink;
+    /*grid-area: 1 / 1 / 1 / 1;*/
+    background: pink;
   }
 }
 
