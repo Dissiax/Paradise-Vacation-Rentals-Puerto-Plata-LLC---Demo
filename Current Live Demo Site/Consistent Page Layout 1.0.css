@@ -19,7 +19,6 @@ header {
   gap: 0.5rem;
   padding: 0.5rem;
   background-color: #f8f8f8ff;
-
 }
 
 /*
@@ -50,6 +49,8 @@ Main header styles
   width: 100%;
   display: flex;
   flex-direction: column;
+  overflow-y: hidden;
+  container-type: scroll-state;
 }
 
 #mainHeader > * {
@@ -63,12 +64,14 @@ Main header styles
   gap: 0.5rem;
   min-height: 2lh;
   font-size: 150%;
+  overflow-x: auto;
 }
 
 #mainHeader li {
   height: 100%;
   border: 1px solid blue;
   white-space: nowrap;
+  align-content: center;
   &:hover {
     opacity: 0.5;
     cursor: pointer;
@@ -79,7 +82,7 @@ Main header styles
     background-color: black;
   }
   a {
-    height: inherit;
+    height: 100%;
   }
 }
 
