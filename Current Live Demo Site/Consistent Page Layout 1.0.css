@@ -261,6 +261,7 @@ Responsive Display Adjustments
 
   li:has(#hamburger) {
     display: block;
+    color: green;
   }
 }
 
