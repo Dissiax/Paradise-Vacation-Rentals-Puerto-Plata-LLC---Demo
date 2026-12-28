@@ -228,6 +228,11 @@ li:has(#hamburger:checked) {
   }
 }
 
+#mainHeader:has(#hamburger:focus) {
+  color: orange;
+  font-weight: bold;
+}
+
 #mainHeader:has(#hamburger:checked)::after {
   /*content: "";
   position: fixed;
@@ -267,7 +272,7 @@ Responsive Display Adjustments
   }
 
   li:has(#hamburger) {
-    display: block;
+    display: inline-flex;
   }
 }
 
