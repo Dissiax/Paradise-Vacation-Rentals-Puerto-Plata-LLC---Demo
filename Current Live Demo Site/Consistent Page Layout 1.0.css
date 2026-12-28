@@ -229,7 +229,7 @@ li:has(#hamburger:checked) {
 }
 
 #mainHeader:has(#hamburger:checked)::after {
-  content: "";
+  /*content: "";
   position: fixed;
   top: 0;
   left: 75dvw;
@@ -249,7 +249,7 @@ li:has(#hamburger:checked) {
     height: 2lh;
     width: auto;
     top: calc(2lh * calc(sibling-index() - 1));
-  }
+  }*/
 }
 
 
