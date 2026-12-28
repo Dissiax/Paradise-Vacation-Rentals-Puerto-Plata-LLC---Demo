@@ -214,6 +214,13 @@ Navigation Bar styles
 Side Nav
 */
 
+li:has(#hamburger:checked) {
+  color: red;
+  * {
+    color: red;
+  }
+}
+
 #mainHeader:has(#hamburger:checked) {
   &::after {
     position: fixed;
