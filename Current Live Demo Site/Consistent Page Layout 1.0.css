@@ -160,8 +160,11 @@ Utility Bar styles
     width: inherit;
     border: 2px solid pink;
   }
-  li:has(#hamburger) {
+  li:has(#hamburger) {display:contents}
+  label:has(#hamburger) {
     display: none;
+    height: 100%;
+    aspect-ratio: 1/1;
     border-radius: 0;
     background-color: inherit;
     background-image: linear-gradient(
@@ -223,7 +226,8 @@ Side Nav
   color: orange;
 }
 
-li:has(#hamburger:checked) {
+label:has(#hamburger:checked) {
+  display: inline-flex;
   color: red;
   * {
     color: red;
