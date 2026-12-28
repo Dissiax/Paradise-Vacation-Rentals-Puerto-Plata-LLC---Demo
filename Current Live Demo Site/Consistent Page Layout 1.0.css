@@ -55,6 +55,7 @@ Main header styles
   overflow-x: auto;
   container-type: scroll-state;
   container-name: head-scroll;
+  position: fixed;
 }
 
 #mainHeader > * {
@@ -208,6 +209,10 @@ Responsive Display Adjustments
   #primaryNav > ul {
     grid-area: 1 / 1 / 1 / 1;
     visibility: hidden;
+  }
+
+  li:has(#hamburger) {
+    display: block;
   }
 }
 
