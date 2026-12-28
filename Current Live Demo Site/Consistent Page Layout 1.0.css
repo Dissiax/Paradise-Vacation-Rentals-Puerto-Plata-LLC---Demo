@@ -213,7 +213,10 @@ Responsive Display Adjustments
 }
 
 @container not scroll-state(scrollable: none) {
-  header nav{
+  * {
+    background: purple;
+  }
+  nav {
     background-color: red;
   }
 }
