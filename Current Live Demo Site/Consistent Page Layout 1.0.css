@@ -157,7 +157,7 @@ Utility Bar styles
   #hamburger {appearance: none;}
   li:has(#hamburger) {
     display: none;
-    height: inherit;
+    height: 100%;
     aspect-ratio: 1/1;
     border-radius: 0;
     background-color: inherit;
@@ -228,17 +228,17 @@ li:has(#hamburger:checked) {
   }
 }
 
-#mainHeader:has(#hamburger:checked) {
-  &::after {
-    position: fixed;
-    top: 0;
-    left: 75dvw;
-    display: block;
-    height: 100dvh;
-    width: 25dvw;
-    background-color: purple;
-    anchor-name: --side-nav;
-  }
+#mainHeader:has(#hamburger:checked)::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 75dvw;
+  display: block;
+  height: 100dvh;
+  width: 25dvw;
+  background-color: purple;
+  anchor-name: --side-nav;
+}
 
   #primaryNav a::after {
     content: attr(anav);
