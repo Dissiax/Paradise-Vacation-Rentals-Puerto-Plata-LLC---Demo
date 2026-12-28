@@ -74,7 +74,6 @@ Main header styles
   height: 100%;
   white-space: nowrap;
   align-content: center;
-  color: cyan;
   &:hover {
     opacity: 0.5;
     cursor: pointer;
@@ -86,7 +85,6 @@ Main header styles
   }
   a {
     height: 100%;
-    color: navy;
   }
 }
 
@@ -210,6 +208,7 @@ Responsive Display Adjustments
 @container head-scroll scroll-state(scrollable: x) {
  * {
    color: yellow;
+   background-color: black;
  }
   
   nav {
