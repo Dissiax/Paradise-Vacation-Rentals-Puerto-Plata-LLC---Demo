@@ -208,7 +208,7 @@ Responsive Display Adjustments
 
 @container head-scroll scroll-state(scrollable: x) {
   #primaryNav > ul {
-    grid-area: 1 / 1 / 1 / 1;
+    /*grid-area: 1 / 1 / 1 / 1;*/
   }
 
   * li:has(#hamburger) {
