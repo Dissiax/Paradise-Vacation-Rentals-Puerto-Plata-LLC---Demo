@@ -56,7 +56,6 @@ Main header styles
   overflow-x: auto;
   container-type: scroll-state;
   container-name: head-scroll;
-  position: fixed;
 }
 
 #mainHeader > * {
