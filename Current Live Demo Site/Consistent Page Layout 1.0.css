@@ -157,13 +157,13 @@ Utility Bar styles
   #hamburger {appearance: none;}
   li:has(#hamburger) {
     display: none;
-    height: 100%;
+    height: inherit;
     aspect-ratio: 1/1;
     border-radius: 0;
     background-color: inherit;
     label {
       display: block;
-      height: inherit;
+      height: 100%;
       width: inherit;
       background-image: linear-gradient(
         to bottom,
