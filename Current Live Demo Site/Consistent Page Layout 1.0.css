@@ -48,9 +48,13 @@ Main header styles
   height: auto;
   width: 100%;
   display: grid;
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: repeat(auto,1fr);
+  gap: 0;
   align-items: stretch;
   overflow-y: hidden;
+  overflow-x: auto;
+  container-type: scroll-state;
+  container-name: head-scroll;
 }
 
 #mainHeader > * {
@@ -61,12 +65,9 @@ Main header styles
   list-style: none;
   display: flex;
   flex-direction: row;
-  gap: 1.25rem;
+  gap: 1.5rem;
   min-height: 2lh;
   font-size: 150%;
-  overflow-x: auto;
-  container-type: scroll-state;
-  container-name: head-scroll;
 }
 
 #mainHeader li {
@@ -92,6 +93,7 @@ Utility Bar styles
 */
   
   #utilityBar {
+    ul {grid-area: 1 / 1 / 1 / 1;}
     > * {justify-content: end;}
     li {
       position: relative;
@@ -177,7 +179,7 @@ Navigation Bar styles
 */
   
   #primaryNav {
-    grid-area: -1 / -1 / -1 / -1;
+    ul {grid-area: 2 / 1 / 2 / 1;}
     li:hover > * {
       position: relative;
       &::after {
@@ -201,12 +203,9 @@ Responsive Display Adjustments
 */
 
 @container head-scroll scroll-state(scrollable: x) {
-  * {
-    background: purple;
-    color: blue;
-  }
   nav {
-    background-color: red;
+    grid-area: 1 / -1 / 1 / -1;
+    background-color: pink;
   }
 }
 
