@@ -13,18 +13,13 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  display: block;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: stretch;
+  gap: 0.5rem;
   padding: 0.5rem;
-  > div {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: stretch;
-    gap: 0.5rem;
-    padding: 0.5rem;
-    background-color: #f8f8f8ff;
-    anchor-name: --header;
-    border: 3px solid green;
-  }
+  background-color: #f8f8f8ff;
+  anchor-name: --header;
 }
 
 /*
@@ -301,6 +296,12 @@ li:has(#hamburger:checked) {
 Responsive Display Adjustments
 */
 
+@container head-scroll not scroll-state(scrollable: x) {
+  #utilityBar > ul {
+    padding: 0;
+  }
+}
+
 @container head-scroll scroll-state(scrollable: x) {
   #primaryNav > ul {
     grid-area: 1 / 1 / 1 / 1;
@@ -317,6 +318,9 @@ Responsive Display Adjustments
 
   li:has(#hamburger) {
     display: block;
+    min-height: 40px;
+    min-width: 40px;
+    background-color: yellow;
   }
 }
 
