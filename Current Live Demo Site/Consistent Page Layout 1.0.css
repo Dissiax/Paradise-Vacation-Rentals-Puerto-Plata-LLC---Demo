@@ -272,7 +272,7 @@ Responsive Display Adjustments
   }
 
   li:has(#hamburger) {
-    display: inline-flex;
+    display: block;
   }
 }
 
