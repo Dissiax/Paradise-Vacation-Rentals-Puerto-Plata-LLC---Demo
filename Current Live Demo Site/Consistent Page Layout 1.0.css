@@ -13,13 +13,17 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: stretch;
-  gap: 0.5rem;
+  display: block;
   padding: 0.5rem;
-  background-color: #f8f8f8ff;
-  anchor-name: --header;
+  > div {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background-color: #f8f8f8ff;
+    anchor-name: --header;
+  }
 }
 
 /*
@@ -304,7 +308,7 @@ Responsive Display Adjustments
   #utilityBar > ul {
     z-index: 1;
     background: light-blue;
-    position: absolute;
+    position: fixed;
     position-anchor: --header;
     position-area: top right;
   }
