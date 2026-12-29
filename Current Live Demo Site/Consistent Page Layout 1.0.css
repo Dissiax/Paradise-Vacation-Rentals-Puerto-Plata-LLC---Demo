@@ -161,6 +161,7 @@ Utility Bar styles
     width: 100%;
     border: 3px solid green;
     position: relative;
+    box-sizing: border-box;
   }
   li:has(#hamburger) {
     display: none;
@@ -233,7 +234,12 @@ li:has(#hamburger:checked) {
   color: navy;
 }
 
-ul:has(#hamburger:checked)::after {
+#hamburger:focus,
+#hamburger:focus-visible {
+  outline: none;
+}
+
+#hamburger:checked::after {
   content: "X";
   position: absolute;
   height: inherit;
@@ -267,14 +273,20 @@ ul:has(#hamburger:checked)::after {
 }
 
   #mainHeader:has(#hamburger:checked) #primaryNav a::after {
-    content: attr(anav);
+    content: "cool";
+    position: absolute;
+    display: block;
+    background: red;
+    color: black;
+    z-index: 12;
+    /*content: attr(anav);
     position: absolute;
     position-anchor: --side-nav;
     position-area: top center;
     display: block;
     height: 2lh;
     width: auto;
-    top: calc(2lh * sibling-index());
+    top: calc(2lh * sibling-index());*/
   }
 
 
