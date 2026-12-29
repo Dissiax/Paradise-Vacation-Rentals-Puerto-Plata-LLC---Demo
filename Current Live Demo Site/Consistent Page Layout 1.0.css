@@ -266,7 +266,7 @@ li:has(#hamburger:checked) {
   display: block;
   height: 100dvh;
   width: 50dvw;
-  transform: translateX(100%);
+  transform: translateX(-100%);
   background-color: purple;
   anchor-name: --side-nav;
   z-index: 2;
