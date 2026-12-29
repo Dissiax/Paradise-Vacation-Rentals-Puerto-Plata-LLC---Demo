@@ -240,6 +240,7 @@ Side Nav
   position: fixed;
   top: 0;
   left: 100dvw;
+  background: purple;
   anchor-name: secondary-nav;
 }
 
@@ -251,6 +252,14 @@ li:has(#hamburger:checked) {
 
 body:has(#hamburger:checked) #secondaryNav {
   transform: translateX(-100%);
+}
+
+#mainHeader:has(#hamburger:checked) #primaryNav a::after {
+  content: attr(anav);
+  position: absolute;
+  position-anchor: --secondary-nav;
+  position-area: top center;
+  top: 3lh;
 }
 
 /*li:has(#hamburger:checked) {
