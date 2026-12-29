@@ -241,12 +241,16 @@ li:has(#hamburger:checked) {
   content: "X";
   position: fixed;
   top: 0;
-  left: 90dvw;
+  left: 100dvw;
+  transform: translateX(-100%);
   /*position-anchor: --side-nav;
   position-area: top right;*/
   display: block;
   height: 2lh;
   aspect-ratio: 1/1;
+  border: 2px solid currentColor;
+  text-align: center;
+  align-items: center;
   z-index: 11;
 }
 
