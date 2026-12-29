@@ -253,7 +253,7 @@ li:has(#hamburger:checked) {
   z-index: 11;*/
 }
 
-#mainHeader:has(#hamburger:checked)::after {
+#mainHeader:has(#hamburger:checked) > ul::after {
   content: "";
   position: fixed;
   top: 0;
