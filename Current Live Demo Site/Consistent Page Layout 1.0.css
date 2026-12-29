@@ -229,9 +229,7 @@ Side Nav
 */
 
 li:has(#hamburger:checked) {
-  :is(&, *) {
-    color: pink;
-  }
+  color: pink;
 }
 
 #mainHeader:has(#hamburger:focus) {
