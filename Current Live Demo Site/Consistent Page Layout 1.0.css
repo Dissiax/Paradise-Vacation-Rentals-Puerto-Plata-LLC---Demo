@@ -154,7 +154,12 @@ Utility Bar styles
     }
   }
 
-  #hamburger {appearance: none;}
+  #hamburger {
+    appearance: none;
+    display: block;
+    height: 100%;
+    width: 100%;
+  }
   li:has(#hamburger) {
     display: none;
     height: 100%;
