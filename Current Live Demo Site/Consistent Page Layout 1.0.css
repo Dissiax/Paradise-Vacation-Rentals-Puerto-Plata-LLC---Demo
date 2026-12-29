@@ -229,11 +229,6 @@ Navigation Bar styles
 Side Nav
 */
 
-#utilityBar:has(#hamburger:checked) li {
-  position: fixed;
-  z-index: 1;
-}
-
 li:has(#hamburger:checked) {
   color: navy;
 }
@@ -302,6 +297,12 @@ Responsive Display Adjustments
   #primaryNav > ul {
     grid-area: 1 / 1 / 1 / 1;
     visibility: hidden;
+  }
+
+  #utilityBar {
+    position: fixed;
+    z-index: 1;
+    background: light-blue;
   }
 
   li:has(#hamburger) {
