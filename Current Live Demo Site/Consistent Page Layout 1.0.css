@@ -262,7 +262,7 @@ li:has(#hamburger:checked) {
   z-index: 10;
 }
 
-  /*#primaryNav a::after {
+  #mainHeader:has(#hamburger:checked) #primaryNav a::after {
     content: attr(anav);
     position: absolute;
     position-anchor: --side-nav;
@@ -270,8 +270,8 @@ li:has(#hamburger:checked) {
     display: block;
     height: 2lh;
     width: auto;
-    top: calc(2lh * calc(sibling-index() - 1));
-  }*/
+    top: calc(2lh * sibling-index());
+  }
 
 
 
