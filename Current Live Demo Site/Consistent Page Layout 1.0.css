@@ -249,6 +249,10 @@ li:has(#hamburger:checked) {
   position: absolute;
   position-anchor: --secondary-nav;
   position-area: top right;
+  display: block;
+  height: 48px;
+  width: 48px;
+  z-index: 1;
 }
 
 body:has(#hamburger:checked) #secondaryNav {
