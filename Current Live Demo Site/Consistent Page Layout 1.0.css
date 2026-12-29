@@ -56,6 +56,7 @@ Main header styles
   overflow-x: auto;
   container-type: scroll-state;
   container-name: head-scroll;
+  anchor-name: --main-head;
 }
 
 #mainHeader > * {
@@ -300,9 +301,12 @@ Responsive Display Adjustments
   }
 
   #utilityBar > ul {
-    position: fixed;
     z-index: 1;
     background: light-blue;
+    position: absolute;
+    position-anchor: --main-head;
+    position-area: top right;
+    display: block;
   }
 
   li:has(#hamburger) {
