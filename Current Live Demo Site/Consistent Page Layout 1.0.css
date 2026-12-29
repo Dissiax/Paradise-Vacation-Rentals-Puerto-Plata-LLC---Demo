@@ -251,6 +251,7 @@ li:has(#hamburger:checked) {
   border: 2px solid currentColor;
   text-align: center;
   align-items: center;
+  align-content: center;
   z-index: 11;
 }
 
