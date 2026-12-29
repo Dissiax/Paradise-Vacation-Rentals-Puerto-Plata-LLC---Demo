@@ -299,7 +299,7 @@ Responsive Display Adjustments
     visibility: hidden;
   }
 
-  #utilityBar {
+  #utilityBar > ul {
     position: fixed;
     z-index: 1;
     background: light-blue;
