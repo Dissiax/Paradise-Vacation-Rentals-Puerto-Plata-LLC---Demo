@@ -95,10 +95,13 @@ Utility Bar styles
 */
   
   #utilityBar {
-    ul {grid-area: 1 / 1 / 1 / 1;}
-    > * {justify-content: end;}
+    > ul {
+      grid-area: 1 / 1 / 1 / 1;
+      justify-content: end;
+    }
+    /*> * {justify-content: end;}*/
     li {
-      position: relative;
+      /*position: relative;*/
       overflow: hidden;
       height: inherit;
       min-height: inherit;
@@ -106,7 +109,6 @@ Utility Bar styles
       border: none;
       border-radius: 50%;
     }
-  }
 
   #search, #help {
     width: 1px;
@@ -160,7 +162,7 @@ Utility Bar styles
     display: block;
     height: 100%;
     width: 100%;
-    border: 3px solid green;
+    /*border: 3px solid green;*/
   }
   li:has(#hamburger) {
     display: none;
@@ -199,7 +201,8 @@ Utility Bar styles
       left: 0;
       border-bottom: 20% solid currentColor;
     }*/
-  }
+  };
+}
 
 /*
 Navigation Bar styles
@@ -240,22 +243,22 @@ Side Nav
   position: fixed;
   top: 0;
   left: 100dvw;
-  background: purple;
+  background-color: purple;
   anchor-name: --secondary-nav;
   ul {list-style: none;}
 }
 
-li:has(#hamburger:checked) {
+#utilityBar li:has(#hamburger:checked) {
   position: absolute;
   position-anchor: --secondary-nav;
   position-area: top right;
   display: block;
   height: 48px;
   width: 48px;
-  z-index: 1;
+  /*z-index: 1;*/
 }
 
-body:has(#hamburger:checked) #secondaryNav {
+header:has(#hamburger:checked) #secondaryNav {
   transform: translateX(-100%);
 }
 
@@ -352,7 +355,7 @@ Responsive Display Adjustments
   #utilityBar > ul {
     /*z-index: 1;*/
     background: light-blue;
-    position: fixed;
+    position: absolute;
     position-anchor: --header;
     position-area: top right;
   }
