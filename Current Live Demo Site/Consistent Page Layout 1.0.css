@@ -262,10 +262,11 @@ li:has(#hamburger:checked) {
   content: "";
   position: fixed;
   top: 0;
-  left: 75dvw;
+  left: 100dvw;
   display: block;
   height: 100dvh;
   width: 50dvw;
+  transform: translateX(100%);
   background-color: purple;
   anchor-name: --side-nav;
   z-index: 2;
