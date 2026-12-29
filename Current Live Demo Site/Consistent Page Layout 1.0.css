@@ -237,6 +237,16 @@ li:has(#hamburger:checked) {
   font-weight: bold;
 }
 
+#hamburger:checked::after {
+  content: "X";
+  position: absolute;
+  position-anchor: --side-nav;
+  position-area: top right;
+  display: block;
+  height: 2lh;
+  aspect-ratio: 1/1;
+}
+
 #mainHeader:has(#hamburger:checked)::after {
   content: "";
   position: fixed;
@@ -247,7 +257,7 @@ li:has(#hamburger:checked) {
   width: 25dvw;
   background-color: purple;
   anchor-name: --side-nav;
-/*}*/
+}
 
   /*#primaryNav a::after {
     content: attr(anav);
@@ -259,7 +269,6 @@ li:has(#hamburger:checked) {
     width: auto;
     top: calc(2lh * calc(sibling-index() - 1));
   }*/
-}
 
 
 
