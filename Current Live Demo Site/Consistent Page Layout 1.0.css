@@ -180,7 +180,7 @@ Utility Bar styles
         transparent 60% 80%,
         currentColor 80% 100%
       );
-      z-index: 11;
+      z-index: 1;
     };
     /*aspect-ratio: 1/1;
     border-radius: 0;
@@ -250,8 +250,8 @@ li:has(#hamburger:checked) {
   /*border: 2px solid currentColor;
   text-align: center;
   align-content: center;
-  z-index: 11;
-}*/
+  z-index: 11;*/
+}
 
 #mainHeader:has(#hamburger:checked)::after {
   content: "";
@@ -263,7 +263,6 @@ li:has(#hamburger:checked) {
   width: 25dvw;
   background-color: purple;
   anchor-name: --side-nav;
-  z-index: 10;
 }
 
   #mainHeader:has(#hamburger:checked) a::after {
@@ -274,7 +273,6 @@ li:has(#hamburger:checked) {
     min-width: 10lh;
     background: red;
     color: black;
-    z-index: 12;
     /*content: attr(anav);
     position: absolute;
     position-anchor: --side-nav;
