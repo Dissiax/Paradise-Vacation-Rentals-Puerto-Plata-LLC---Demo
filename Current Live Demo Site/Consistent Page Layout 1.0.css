@@ -358,9 +358,10 @@ Responsive Display Adjustments
     position: absolute;
     position-anchor: --header;
     position-area: top right;
+    display: flex;
   }
 
-  li:has(#hamburger) {
+  #utilityBar li:has(#hamburger) {
     display: block;
   }
 }
