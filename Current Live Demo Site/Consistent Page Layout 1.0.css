@@ -233,7 +233,7 @@ li:has(#hamburger:checked) {
   color: navy;
 }
 
-#hamburger:checked::after {
+ul:has(#hamburger:checked)::after {
   content: "X";
   position: absolute;
   height: inherit;
@@ -250,7 +250,7 @@ li:has(#hamburger:checked) {
   border: 2px solid currentColor;
   text-align: center;
   align-content: center;
-  z-index: 20;
+  z-index: 11;
 }
 
 #mainHeader:has(#hamburger:checked)::after {
