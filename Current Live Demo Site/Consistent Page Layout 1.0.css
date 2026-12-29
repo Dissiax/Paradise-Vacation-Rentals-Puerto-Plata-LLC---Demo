@@ -234,6 +234,9 @@ Side Nav
 
 li:has(#hamburger:checked) {
   color: navy;
+  position: absolute;
+  position-anchor: --side-nav;
+  position-area: top right;
 }
 
 #hamburger:checked::after {
@@ -318,9 +321,6 @@ Responsive Display Adjustments
 
   li:has(#hamburger) {
     display: block;
-    min-height: 40px;
-    min-width: 40px;
-    background-color: yellow;
   }
 }
 
