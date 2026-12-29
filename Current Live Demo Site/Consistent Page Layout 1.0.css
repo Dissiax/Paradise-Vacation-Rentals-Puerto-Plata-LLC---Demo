@@ -229,8 +229,8 @@ Navigation Bar styles
 Side Nav
 */
 
-#primaryNav:has(#hamburger:checked) {
-  position: absolute;
+#utilityBar:has(#hamburger:checked) {
+  position: fixed;
   z-index: 1;
 }
 
