@@ -229,12 +229,7 @@ Side Nav
 */
 
 li:has(#hamburger:checked) {
-  color: pink;
-}
-
-#mainHeader:has(#hamburger:focus) {
-  color: orange;
-  font-weight: bold;
+  color: navy;
 }
 
 #hamburger:checked::after {
@@ -250,7 +245,6 @@ li:has(#hamburger:checked) {
   aspect-ratio: 1/1;
   border: 2px solid currentColor;
   text-align: center;
-  align-items: center;
   align-content: center;
   z-index: 11;
 }
