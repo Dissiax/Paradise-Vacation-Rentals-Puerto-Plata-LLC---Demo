@@ -260,6 +260,9 @@ body:has(#hamburger:checked) #secondaryNav {
   position-anchor: --secondary-nav;
   position-area: top center;
   top: 3lh;
+  display: block;
+  height: 1.5lh;
+  min-width: 4lh;
 }
 
 /*li:has(#hamburger:checked) {
