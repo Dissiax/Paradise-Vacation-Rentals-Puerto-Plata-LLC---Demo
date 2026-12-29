@@ -230,7 +230,7 @@ Side Nav
 
 li:has(#hamburger:checked) {
   :is(&, *) {
-    color: purple;
+    color: pink;
   }
 }
 
