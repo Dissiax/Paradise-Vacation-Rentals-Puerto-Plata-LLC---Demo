@@ -229,7 +229,7 @@ Navigation Bar styles
 Side Nav
 */
 
-#utilityBar:has(#hamburger:checked) {
+#utilityBar:has(#hamburger:checked) li {
   position: fixed;
   z-index: 1;
 }
