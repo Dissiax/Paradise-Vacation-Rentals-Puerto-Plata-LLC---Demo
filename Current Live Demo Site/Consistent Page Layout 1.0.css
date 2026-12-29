@@ -168,7 +168,7 @@ Utility Bar styles
     border-radius: 0;
     background-color: inherit;
     color: black;
-    z-index: 20;
+    z-index: 3;
     label {
       display: block;
       height: 100%;
@@ -229,6 +229,11 @@ Navigation Bar styles
 Side Nav
 */
 
+#primaryNav:has(#hamburger:checked) {
+  position: absolute;
+  z-index: 1;
+}
+
 li:has(#hamburger:checked) {
   color: navy;
 }
@@ -260,9 +265,10 @@ li:has(#hamburger:checked) {
   left: 75dvw;
   display: block;
   height: 100dvh;
-  width: 25dvw;
+  width: 50dvw;
   background-color: purple;
   anchor-name: --side-nav;
+  z-index: 2;
 }
 
   #mainHeader:has(#hamburger:checked) a::after {
