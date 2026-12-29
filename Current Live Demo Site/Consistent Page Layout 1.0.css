@@ -241,13 +241,14 @@ Side Nav
   top: 0;
   left: 100dvw;
   background: purple;
-  anchor-name: secondary-nav;
+  anchor-name: --secondary-nav;
+  ul {list-style: none;}
 }
 
 li:has(#hamburger:checked) {
   position: absolute;
   position-anchor: --secondary-nav;
-  position-area: top center;
+  position-area: top right;
 }
 
 body:has(#hamburger:checked) #secondaryNav {
@@ -349,7 +350,7 @@ Responsive Display Adjustments
     background: light-blue;
     position: fixed;
     position-anchor: --header;
-    position-area: top left;
+    position-area: top right;
   }
 
   li:has(#hamburger) {
