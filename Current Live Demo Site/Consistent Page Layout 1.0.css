@@ -160,6 +160,7 @@ Utility Bar styles
     height: 100%;
     width: 100%;
     border: 3px solid green;
+    position: relative;
   }
   li:has(#hamburger) {
     display: none;
@@ -234,19 +235,22 @@ li:has(#hamburger:checked) {
 
 #hamburger:checked::after {
   content: "X";
-  position: fixed;
+  position: absolute;
+  height: inherit;
+  width: inherit;
+  /*position: fixed;
   top: 0;
   left: 100dvw;
-  transform: translateX(-100%);
+  transform: translateX(-100%);*/
   /*position-anchor: --side-nav;
   position-area: top right;*/
   display: block;
-  height: 2lh;
-  aspect-ratio: 1/1;
+  /*height: 2lh;
+  aspect-ratio: 1/1;*/
   border: 2px solid currentColor;
   text-align: center;
   align-content: center;
-  z-index: 11;
+  z-index: 20;
 }
 
 #mainHeader:has(#hamburger:checked)::after {
