@@ -239,12 +239,15 @@ li:has(#hamburger:checked) {
 
 #hamburger:checked::after {
   content: "X";
-  position: absolute;
-  position-anchor: --side-nav;
-  position-area: top right;
+  position: fixed;
+  top: 0;
+  left: 90dvw;
+  /*position-anchor: --side-nav;
+  position-area: top right;*/
   display: block;
   height: 2lh;
   aspect-ratio: 1/1;
+  z-index: 11;
 }
 
 #mainHeader:has(#hamburger:checked)::after {
@@ -257,6 +260,7 @@ li:has(#hamburger:checked) {
   width: 25dvw;
   background-color: purple;
   anchor-name: --side-nav;
+  z-index: 10;
 }
 
   /*#primaryNav a::after {
