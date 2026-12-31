@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+/*
+Initial DOM setup and golbal styling choices
+*/
+
+:root {
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scrollbar-width: auto;
+  scrollbar-color: initial initial;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  width: 100%;
+}
+
+
+
+
+
+/*
+General styles used to enhance user accessability in the site
+*/
+
+.inset {
+  padding: 0.5rem;
+}
+
+.interact {
+  height: 1lh;
+  min-height: 24px;
+  min-width: 24px;
+  max-height: 100dvh;
+  max-width: 100dvw;
+}
+
+@media (any-pointer: coarse) {
+  .interact {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
