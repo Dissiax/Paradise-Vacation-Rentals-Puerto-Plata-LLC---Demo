@@ -187,6 +187,9 @@ Responsive Display Adjustments
     grid-area: 1 / 2 / 1 / 2;
     visibility: hidden;
   }
+  #primaryNav ul * {
+    visibility: hidden;
+  }
 }
 
 
