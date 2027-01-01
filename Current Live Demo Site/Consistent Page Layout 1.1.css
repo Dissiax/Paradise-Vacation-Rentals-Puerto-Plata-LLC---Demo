@@ -184,7 +184,7 @@ Responsive Display Adjustments
 
 @container header scroll-state(scrollable: x) {
   #primaryNav ul {
-    grid-area: 2 / 1 / 2 / 1;
+    grid-area: 1 / 2 / 1 / 2;
     visibility: hidden;
   }
 }
