@@ -182,13 +182,7 @@ header:has(#hamburger:checked) #secondaryNav {
 Responsive Display Adjustments
 */
 
-@container head-scroll not scroll-state(scrollable: x) {
-  #utilityBar > ul {
-    padding: 0;
-  }
-}
-
-@container head-scroll scroll-state(scrollable: x) {
+@container header scroll-state(scrollable: x) {
   ul:has(#hamburger) {
     grid-area: 2 / 1 / 2 / 1;
     visibility: hidden;
