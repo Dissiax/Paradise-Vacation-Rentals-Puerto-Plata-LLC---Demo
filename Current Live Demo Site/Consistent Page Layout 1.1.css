@@ -32,7 +32,7 @@ header li {
   :active {
     opacity: 1;
     background: currentColor;
-    color: #ffffffff;
+    > {color: #ffffffff;}
   }
 }
 
