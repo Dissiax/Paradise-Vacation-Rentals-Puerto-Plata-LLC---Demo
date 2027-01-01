@@ -8,6 +8,7 @@ body {
     display: grid;
     grid-template-rows: auto 1fr auto;
     height: 100vh; /*not dvh because keyboard shrinks whole page too much (maybe change)*/
+    max-height: 100vh;
 }
 
 
