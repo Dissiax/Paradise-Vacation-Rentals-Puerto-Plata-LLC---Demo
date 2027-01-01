@@ -28,8 +28,20 @@ main {
 
 fieldset {
     display: block;
-    height: 100%;
-    width: 100%;
+    height: auto;
+    width: 100dvw;
+}
+
+#date {
+}
+
+#room {
+}
+
+#info {
+}
+
+#payment {
 }
 
 
