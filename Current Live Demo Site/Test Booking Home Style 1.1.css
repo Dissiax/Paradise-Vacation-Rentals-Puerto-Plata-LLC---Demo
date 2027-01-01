@@ -19,6 +19,16 @@ Main Content container styles
 */
 
 main {
+    display: flex;
+    flex-direction: row;
+    overflow-y: hidden;
+    overflow-x: auto;
+}
+
+fieldset {
+    display: block;
+    height: 100%;
+    width: 100%;
 }
 
 
