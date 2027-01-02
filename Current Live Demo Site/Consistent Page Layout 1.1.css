@@ -191,6 +191,10 @@ Responsive Display Adjustments
     visibility: hidden;
     }
   }
+
+  * {
+    border: 2px dashed green;
+  }
 }
 
 
