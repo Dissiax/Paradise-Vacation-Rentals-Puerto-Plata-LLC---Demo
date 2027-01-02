@@ -4,6 +4,7 @@ header {
   display: grid;
   grid-template-rows: repeat(auto, 1fr);
   grid-template-columns: auto 1fr;
+  width: inherit;
   font-size: 150%;
   overflow-y: hidden;
   overflow-x: auto;
