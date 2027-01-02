@@ -193,7 +193,7 @@ Responsive Display Adjustments
     }
   }
 
-  * {
+  #primaryNav * {
     border: 2px dashed green;
   }
 }
